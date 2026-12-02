@@ -1,0 +1,4 @@
+{
+  "name": "no-comment",
+  "description": "에이전트가 C# 파일에 새 주석을 쓰지 못하게 막는 PreToolUse 훅 (Windows)"
+}
