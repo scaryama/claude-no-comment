@@ -16,6 +16,8 @@ Windows, [Git for Windows](https://git-scm.com/download/win), Python 3.7 이상(
 ```
 `--scope local` 은 그 폴더(clone)에만 겁니다. clone 이 여럿이면 clone 마다 설치·업데이트합니다.
 
+설치 확인: Claude Code 에서 `/hooks` 를 열면 PreToolUse 아래에 no-comment 의 `run.sh` 항목이 보입니다.
+
 ## 막는 것과 통과하는 것
 - 막음: 새로 넣은 `//`, `///`, `/* */` 주석(문자열 안의 `//` 는 주석이 아님)
 - 통과
